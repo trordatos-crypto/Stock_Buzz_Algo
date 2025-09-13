@@ -1,0 +1,14 @@
+default:
+  # Symbol for the underlying index
+  index_symbol: "NSE:NIFTY 50"
+
+  # Option series identifier (e.g., NIFTY25JAN)
+  # This should be updated to the current expiry
+  symbol_initials: "NIFTY25SEP"
+
+  # Number of strikes to track around ATM
+  # (e.g., 2 means ATM-2, ATM-1, ATM, ATM+1, ATM+2)
+  strike_count: 2
+
+  # Update interval in seconds
+  update_interval: 60
